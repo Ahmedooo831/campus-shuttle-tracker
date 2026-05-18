@@ -1,0 +1,299 @@
+{
+  "users": [
+    {
+      "id": "admin-campus",
+      "email": "admin@campusshuttle.dev",
+      "fullName": "Campus Admin",
+      "phoneNumber": "+60-1111111111",
+      "role": "admin",
+      "universityId": "uni-main",
+      "notificationRadiusMeters": 350,
+      "createdAt": "2026-05-18T00:00:00.000Z",
+      "updatedAt": "2026-05-18T00:00:00.000Z"
+    },
+    {
+      "id": "student-amy",
+      "email": "student@campusshuttle.dev",
+      "fullName": "Amy Student",
+      "phoneNumber": "+60-1222222222",
+      "role": "student",
+      "universityId": "uni-main",
+      "preferredRouteId": "route-blue-line",
+      "preferredStationId": "station-library",
+      "notificationRadiusMeters": 300,
+      "createdAt": "2026-05-18T00:00:00.000Z",
+      "updatedAt": "2026-05-18T00:00:00.000Z"
+    },
+    {
+      "id": "driver-hakim",
+      "email": "driver@campusshuttle.dev",
+      "fullName": "Hakim Rahman",
+      "phoneNumber": "+60-1333333333",
+      "role": "driver",
+      "universityId": "uni-main",
+      "createdAt": "2026-05-18T00:00:00.000Z",
+      "updatedAt": "2026-05-18T00:00:00.000Z"
+    }
+  ],
+  "drivers": [
+    {
+      "id": "driver-hakim",
+      "fullName": "Hakim Rahman",
+      "email": "driver@campusshuttle.dev",
+      "licenseNumber": "MY-KL-7788",
+      "phoneNumber": "+60-1333333333",
+      "assignedBusId": "bus-blue-1",
+      "assignedRouteIds": [
+        "route-blue-line"
+      ],
+      "online": true,
+      "createdAt": "2026-05-18T00:00:00.000Z",
+      "updatedAt": "2026-05-18T00:00:00.000Z"
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-blue-line",
+      "universityId": "uni-main",
+      "name": "Blue Line",
+      "code": "BL-01",
+      "description": "Main library to engineering and student housing.",
+      "color": "#2667FF",
+      "stationIds": [
+        "station-library",
+        "station-science",
+        "station-engineering",
+        "station-dorms"
+      ],
+      "polyline": [
+        {
+          "latitude": 3.0742,
+          "longitude": 101.4993
+        },
+        {
+          "latitude": 3.0735,
+          "longitude": 101.5014
+        },
+        {
+          "latitude": 3.0722,
+          "longitude": 101.5031
+        },
+        {
+          "latitude": 3.0711,
+          "longitude": 101.5053
+        }
+      ],
+      "estimatedTimes": {
+        "station-library": 0,
+        "station-science": 4,
+        "station-engineering": 8,
+        "station-dorms": 13
+      },
+      "loop": false,
+      "isActive": true
+    },
+    {
+      "id": "route-loop-line",
+      "universityId": "uni-main",
+      "name": "Campus Loop",
+      "code": "CL-02",
+      "description": "Circular service connecting admin, sports, and parking.",
+      "color": "#0F172A",
+      "stationIds": [
+        "station-admin",
+        "station-sports",
+        "station-parking"
+      ],
+      "polyline": [
+        {
+          "latitude": 3.0751,
+          "longitude": 101.4978
+        },
+        {
+          "latitude": 3.0763,
+          "longitude": 101.4999
+        },
+        {
+          "latitude": 3.0748,
+          "longitude": 101.5022
+        },
+        {
+          "latitude": 3.0739,
+          "longitude": 101.4997
+        },
+        {
+          "latitude": 3.0751,
+          "longitude": 101.4978
+        }
+      ],
+      "estimatedTimes": {
+        "station-admin": 0,
+        "station-sports": 5,
+        "station-parking": 9
+      },
+      "loop": true,
+      "isActive": true
+    }
+  ],
+  "stations": [
+    {
+      "id": "station-library",
+      "routeId": "route-blue-line",
+      "name": "Main Library",
+      "latitude": 3.0742,
+      "longitude": 101.4993,
+      "order": 1,
+      "etaOffsetMinutes": 0,
+      "address": "Central Academic Zone"
+    },
+    {
+      "id": "station-science",
+      "routeId": "route-blue-line",
+      "name": "Science Complex",
+      "latitude": 3.0735,
+      "longitude": 101.5014,
+      "order": 2,
+      "etaOffsetMinutes": 4,
+      "address": "Science Faculty"
+    },
+    {
+      "id": "station-engineering",
+      "routeId": "route-blue-line",
+      "name": "Engineering Block",
+      "latitude": 3.0722,
+      "longitude": 101.5031,
+      "order": 3,
+      "etaOffsetMinutes": 8,
+      "address": "Engineering Hill"
+    },
+    {
+      "id": "station-dorms",
+      "routeId": "route-blue-line",
+      "name": "Student Residences",
+      "latitude": 3.0711,
+      "longitude": 101.5053,
+      "order": 4,
+      "etaOffsetMinutes": 13,
+      "address": "North Residence Hall"
+    },
+    {
+      "id": "station-admin",
+      "routeId": "route-loop-line",
+      "name": "Admin Centre",
+      "latitude": 3.0751,
+      "longitude": 101.4978,
+      "order": 1,
+      "etaOffsetMinutes": 0,
+      "address": "Administration Building"
+    },
+    {
+      "id": "station-sports",
+      "routeId": "route-loop-line",
+      "name": "Sports Arena",
+      "latitude": 3.0763,
+      "longitude": 101.4999,
+      "order": 2,
+      "etaOffsetMinutes": 5,
+      "address": "Arena Entrance"
+    },
+    {
+      "id": "station-parking",
+      "routeId": "route-loop-line",
+      "name": "South Parking",
+      "latitude": 3.0748,
+      "longitude": 101.5022,
+      "order": 3,
+      "etaOffsetMinutes": 9,
+      "address": "Parking Zone B"
+    }
+  ],
+  "buses": [
+    {
+      "id": "bus-blue-1",
+      "busId": "BUS-01",
+      "label": "Blue Shuttle 1",
+      "licensePlate": "VCD 1024",
+      "driverId": "driver-hakim",
+      "routeId": "route-blue-line",
+      "universityId": "uni-main",
+      "currentCoordinates": {
+        "latitude": 3.0739,
+        "longitude": 101.5002
+      },
+      "currentSpeed": 24,
+      "heading": 84,
+      "occupancyLabel": "Moderate",
+      "online": true,
+      "lastUpdated": "2026-05-18T00:00:00.000Z",
+      "currentStationId": "station-library"
+    },
+    {
+      "id": "bus-loop-2",
+      "busId": "BUS-02",
+      "label": "Campus Loop 2",
+      "licensePlate": "WYX 4381",
+      "driverId": "",
+      "routeId": "route-loop-line",
+      "universityId": "uni-main",
+      "currentCoordinates": {
+        "latitude": 3.0759,
+        "longitude": 101.4991
+      },
+      "currentSpeed": 18,
+      "heading": 122,
+      "occupancyLabel": "Light",
+      "online": false,
+      "lastUpdated": "2026-05-18T00:00:00.000Z"
+    }
+  ],
+  "trips": [
+    {
+      "id": "trip-blue-ongoing",
+      "busId": "bus-blue-1",
+      "routeId": "route-blue-line",
+      "driverId": "driver-hakim",
+      "universityId": "uni-main",
+      "status": "active",
+      "currentStationId": "station-science",
+      "delayMinutes": 1,
+      "startedAt": "2026-05-18T00:10:00.000Z",
+      "lastSyncedAt": "2026-05-18T00:15:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-route-started",
+      "userId": "student-amy",
+      "routeId": "route-blue-line",
+      "busId": "bus-blue-1",
+      "stationId": "station-library",
+      "title": "Blue Line is live",
+      "body": "Hakim has started the Blue Line route.",
+      "type": "route_started",
+      "read": false,
+      "createdAt": "2026-05-18T00:10:00.000Z"
+    },
+    {
+      "id": "notif-delay",
+      "userId": "student-amy",
+      "routeId": "route-blue-line",
+      "busId": "bus-blue-1",
+      "stationId": "station-science",
+      "title": "Minor delay detected",
+      "body": "Blue Shuttle 1 is currently running 1 minute behind schedule.",
+      "type": "delay",
+      "read": false,
+      "createdAt": "2026-05-18T00:14:00.000Z"
+    }
+  ],
+  "appConfig": [
+    {
+      "id": "global",
+      "brandName": "Campus Shuttle Tracker",
+      "supportEmail": "transport@campusshuttle.dev",
+      "nearStationRadiusMeters": 300,
+      "routeStartWindowMinutes": 15,
+      "enableDarkMode": true
+    }
+  ]
+}

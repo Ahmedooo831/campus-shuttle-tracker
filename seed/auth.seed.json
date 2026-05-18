@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "uid": "admin-campus",
+      "displayName": "Campus Admin",
+      "email": "admin@campusshuttle.dev",
+      "password": "Admin123!",
+      "role": "admin",
+      "routeIds": [
+        "route-blue-line",
+        "route-loop-line"
+      ]
+    },
+    {
+      "uid": "student-amy",
+      "displayName": "Amy Student",
+      "email": "student@campusshuttle.dev",
+      "password": "Student123!",
+      "role": "student",
+      "routeIds": [
+        "route-blue-line"
+      ]
+    },
+    {
+      "uid": "driver-hakim",
+      "displayName": "Hakim Rahman",
+      "email": "driver@campusshuttle.dev",
+      "password": "Driver123!",
+      "role": "driver",
+      "routeIds": [
+        "route-blue-line"
+      ]
+    }
+  ]
+}

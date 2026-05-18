@@ -1,0 +1,47 @@
+{
+  "activeBuses": {
+    "bus-blue-1": {
+      "busId": "bus-blue-1",
+      "driverId": "driver-hakim",
+      "routeId": "route-blue-line",
+      "coordinates": {
+        "latitude": 3.0739,
+        "longitude": 101.5002
+      },
+      "speedKph": 24,
+      "heading": 84,
+      "online": true,
+      "tripId": "trip-blue-ongoing",
+      "occupancyLabel": "Moderate",
+      "currentStationId": "station-science",
+      "lastUpdated": "2026-05-18T00:15:00.000Z"
+    },
+    "bus-loop-2": {
+      "busId": "bus-loop-2",
+      "driverId": "",
+      "routeId": "route-loop-line",
+      "coordinates": {
+        "latitude": 3.0759,
+        "longitude": 101.4991
+      },
+      "speedKph": 0,
+      "heading": 0,
+      "online": false,
+      "occupancyLabel": "Light",
+      "lastUpdated": "2026-05-18T00:00:00.000Z"
+    }
+  },
+  "dispatch": {
+    "driver-hakim": {
+      "connection": "online",
+      "queueSize": 0,
+      "lastHeartbeat": "2026-05-18T00:15:00.000Z"
+    }
+  },
+  "connectionStatus": {
+    "driver-hakim": {
+      "state": "online",
+      "lastChanged": "2026-05-18T00:15:00.000Z"
+    }
+  }
+}

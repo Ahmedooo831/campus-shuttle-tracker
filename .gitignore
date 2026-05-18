@@ -1,0 +1,15 @@
+﻿node_modules/
+.expo/
+dist/
+build/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*.local
+apps/*/.expo/
+apps/*/dist/
+apps/*/web-build/
+temp-expo/

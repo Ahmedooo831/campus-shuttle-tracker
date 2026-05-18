@@ -1,0 +1,24 @@
+{
+  "rules": {
+    ".read": "auth != null",
+    "activeBuses": {
+      ".read": "auth != null",
+      "$busId": {
+        ".write": "auth != null && (auth.token.role === 'driver' || auth.token.role === 'admin')",
+        ".validate": "newData.hasChildren(['busId', 'driverId', 'routeId', 'coordinates', 'online', 'lastUpdated'])"
+      }
+    },
+    "dispatch": {
+      ".read": "auth != null",
+      "$driverId": {
+        ".write": "auth != null && (auth.uid === $driverId || auth.token.role === 'admin')"
+      }
+    },
+    "connectionStatus": {
+      "$uid": {
+        ".read": "auth != null && (auth.uid === $uid || auth.token.role === 'admin')",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    }
+  }
+}
